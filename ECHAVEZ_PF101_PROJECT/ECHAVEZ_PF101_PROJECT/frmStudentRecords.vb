@@ -47,11 +47,11 @@ Public Class frmStudentRecords
             vbCrLf & vbCrLf &
             "Add a record, search by name, and compare the row count here. Reopen the app to verify the data came from disk.", _snapshotStatus, practiceButton)
         AddReadingTab("Week 15 - Offline deployment",
-            "On the development machine, use Package-Release.ps1 to build the portable ZIP and the optional Inno Setup installer. On Windows with .NET Framework 4.7.2 or later 4.x, run Setup or extract the full ZIP and open the app." &
+            "A data-driven desktop application saves information so that records remain available after the program closes. This portfolio uses SQLite for Student Performance Records and the Catch Game leaderboard, without requiring a separate database server." &
             vbCrLf & vbCrLf &
-            "Open Student Performance Records. The first visit creates the table and database in your Windows profile. Add a record, close the app, " &
-            "and reopen it to confirm persistence. Run the same exercise offline to verify that the packaged SQLite libraries and local file are sufficient." &
-            vbCrLf & vbCrLf & "Database file" & vbCrLf & StudentRecordsStore.DefaultDatabasePath)
+            "A portable application package includes the program files, game images, and database libraries. An Inno Setup installer provides an installation process, shortcuts, and uninstall support. Both approaches allow the application to be distributed on compatible Windows computers." &
+            vbCrLf & vbCrLf &
+            "Try it: Open Week 13, add a sample student record, close the application, and reopen it. The record should still be available. The database is saved in your Windows user profile. Technical packaging instructions are provided separately in the project README.")
         _tabs.TabPages.Add(rowPractice)
     End Sub
 
