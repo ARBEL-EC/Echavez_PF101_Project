@@ -22,19 +22,19 @@ Public Class frmPortfolioInfo
                 PortfolioPages.BuildCoverage(Me)
             Case PortfolioInfoPage.Developer
                 PortfolioPages.BuildTextPage(Me, "Developer Information",
-                    "Arbel · BSIT, Section SBIT-2E", "Quezon City University",
+                    "Arlvel L. Echavez · BSIT · SBIT-2E", "Quezon City University",
                     "PF101 · Object-Oriented Programming",
                     "This portfolio is built in Visual Basic .NET and Windows Forms on .NET Framework 4.7.2.")
             Case PortfolioInfoPage.Midterm
-                PortfolioPages.BuildTextPage(Me, "Week 9 · Midterm",
-                    "Course material pending",
-                    "The syllabus lists the midterm assessment here. The supplied course materials include no separate Week 9 presentation.",
-                    "Use Midterm Practice in Practice & Activities to review Weeks 1–8.")
+                PortfolioPages.BuildTextPage(Me, "Week 9 · Midterm Assessment",
+                    "Midterm review",
+                    "Week 9 is the scheduled midterm examination period. Review topics from Weeks 1–8, including OOP concepts, Windows Forms, control flow, and arrays.",
+                    "For additional review, open Midterm Practice under Practice & Activities. Those questions are practice material, not official examination items.")
             Case Else
                 PortfolioPages.BuildTextPage(Me, "About This Project",
                     "PF101 Object-Oriented Programming Portfolio",
                     "The portfolio uses interactive VB.NET Windows Forms examples to demonstrate OOP, control flow, desktop interfaces, and data access.",
-                    "Weeks 1–15 follow the supplied course materials. The practice quizzes are unofficial study material.",
+                    "The portfolio covers PF101 topics from Weeks 1–15. Week 9 is dedicated to the midterm assessment, and the practice quizzes are for self-review.",
                     "Student Performance Records and the Catch Game leaderboard use separate offline SQLite databases in the current Windows user profile.")
         End Select
     End Sub
@@ -98,7 +98,7 @@ Friend Module PortfolioPages
         grid.Rows.Add("6", "Apply decisions, loops, and date and string operations.", "Grade branches, bounded loop traces, and date and text exercises")
         grid.Rows.Add("7", "Create and traverse arrays and collections.", "Months ListBox, score search, and matrix totals")
         grid.Rows.Add("8", "Work with common dialogs, editable text, and data views.", "TXT and RTF editor with a TreeView and ListView browser")
-        grid.Rows.Add("9", "Review the material before the midterm assessment.", "Course material pending. Midterm Practice is available separately.")
+        grid.Rows.Add("9", "Complete the midterm assessment and review earlier lessons.", "Midterm Practice provides review questions for topics from Weeks 1–8.")
         grid.Rows.Add("10", "Trace code and handle file and runtime errors.", "Debugger walkthrough and file recovery exercise")
         grid.Rows.Add("11", "Use .NET Framework drawing and manage MDI child windows.", "GDI+ shape canvas and MDI workspace")
         grid.Rows.Add("12", "Preview and print a document and handle text.", "Paginated editor printing and the Week 6 string lab")
